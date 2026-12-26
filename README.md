@@ -14,9 +14,9 @@ Soy un backend developer enfocado actualmente en python y sus herramientas relac
 
 Principal
 
-![Stack](https://skillicons.dev/icons?i=python,fastapi,postgres)
+![Stack](https://skillicons.dev/icons?i=python,fastapi,postgres,github)
 
 
 Otros
 
-![Stack](https://skillicons.dev/icons?i=html,css,sass,javascript,php,mysql,azure,git,github)
+![Stack](https://skillicons.dev/icons?i=html,css,mysql)
